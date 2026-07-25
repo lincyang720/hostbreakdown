@@ -28,7 +28,7 @@ export const hostingProviders: Provider[] = [
     websiteBuilder: 'Hostinger Website Builder + WordPress',
     renewalPrice: 8.99,
     supportChannels: '24/7 Live Chat',
-    affiliateUrl: 'https://hostinger.com?ref=YOUR_ID',
+    affiliateUrl: 'https://hostinger.com',
     pros: [
       'Lowest starting price in the market',
       'Free domain + SSL included',
@@ -54,7 +54,7 @@ export const hostingProviders: Provider[] = [
     websiteBuilder: 'WordPress + Bluehost Builder',
     renewalPrice: 10.99,
     supportChannels: '24/7 Phone + Live Chat',
-    affiliateUrl: 'https://bluehost.com?ref=YOUR_ID',
+    affiliateUrl: 'https://bluehost.com',
     pros: [
       'Official WordPress.org recommended host since 2005',
       'Free domain + SSL for first year',
@@ -80,7 +80,7 @@ export const hostingProviders: Provider[] = [
     websiteBuilder: 'WordPress + Weebly',
     renewalPrice: 14.99,
     supportChannels: '24/7 Phone + Live Chat + Tickets',
-    affiliateUrl: 'https://siteground.com?ref=YOUR_ID',
+    affiliateUrl: 'https://siteground.com',
     pros: [
       'Excellent customer support',
       'Strong uptime record',
@@ -106,7 +106,7 @@ export const hostingProviders: Provider[] = [
     websiteBuilder: 'WordPress + DreamHost Builder',
     renewalPrice: 7.99,
     supportChannels: '24/7 Chat + Tickets',
-    affiliateUrl: 'https://dreamhost.com?ref=YOUR_ID',
+    affiliateUrl: 'https://dreamhost.com',
     pros: [
       'Unlimited storage on entry plan',
       '97-day money-back guarantee',
@@ -132,7 +132,7 @@ export const hostingProviders: Provider[] = [
     websiteBuilder: 'IONOS Website Builder + WordPress',
     renewalPrice: 6.0,
     supportChannels: '24/7 Phone + Chat',
-    affiliateUrl: 'https://ionos.com?ref=YOUR_ID',
+    affiliateUrl: 'https://ionos.com',
     pros: [
       'Cheapest first-year pricing',
       'Up to 500 free email accounts',
@@ -158,7 +158,7 @@ export const hostingProviders: Provider[] = [
     websiteBuilder: 'WordPress + Namecheap Site Maker',
     renewalPrice: 4.48,
     supportChannels: '24/7 Live Chat + Tickets',
-    affiliateUrl: 'https://namecheap.com?ref=YOUR_ID',
+    affiliateUrl: 'https://namecheap.com',
     pros: [
       'Very low renewal price',
       'Strong domain management',
@@ -184,7 +184,7 @@ export const hostingProviders: Provider[] = [
     websiteBuilder: 'WordPress + A2 SiteBuilder',
     renewalPrice: 12.99,
     supportChannels: '24/7 Phone + Chat + Tickets',
-    affiliateUrl: 'https://a2hosting.com?ref=YOUR_ID',
+    affiliateUrl: 'https://a2hosting.com',
     pros: [
       'Anytime money-back guarantee',
       'Free site migration',
@@ -210,7 +210,7 @@ export const hostingProviders: Provider[] = [
     websiteBuilder: 'WordPress + GreenGeeks Site Builder',
     renewalPrice: 11.95,
     supportChannels: '24/7 Phone + Chat + Tickets',
-    affiliateUrl: 'https://greengeeks.com?ref=YOUR_ID',
+    affiliateUrl: 'https://greengeeks.com',
     pros: [
       'Eco-friendly hosting (300% renewable energy match)',
       'Unlimited storage on entry plan',

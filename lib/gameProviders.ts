@@ -27,7 +27,7 @@ export const palworldProviders: GameProvider[] = [
     ram: '4GB',
     freeTrial: true,
     dataCenters: 'US, EU',
-    affiliateUrl: 'https://indifferentbroccoli.com?ref=YOUR_ID',
+    affiliateUrl: 'https://indifferentbroccoli.com',
     pros: [
       'Cheapest monthly option',
       'Clean control panel',
@@ -53,7 +53,7 @@ export const palworldProviders: GameProvider[] = [
     ram: '4-16GB',
     freeTrial: false,
     dataCenters: 'US, EU, Asia',
-    affiliateUrl: 'https://g-portal.com?ref=YOUR_ID',
+    affiliateUrl: 'https://g-portal.com',
     pros: [
       'Flexible rental periods',
       'Global data center coverage',
@@ -79,7 +79,7 @@ export const palworldProviders: GameProvider[] = [
     ram: '4-16GB',
     freeTrial: false,
     dataCenters: 'US, EU, AU',
-    affiliateUrl: 'https://shockbyte.com?ref=YOUR_ID',
+    affiliateUrl: 'https://shockbyte.com',
     pros: [
       'Good reputation in game hosting',
       'Instant server activation',
@@ -105,7 +105,7 @@ export const palworldProviders: GameProvider[] = [
     ram: '4GB+',
     freeTrial: false,
     dataCenters: 'EU, US',
-    affiliateUrl: 'https://zap-hosting.com?ref=YOUR_ID',
+    affiliateUrl: 'https://zap-hosting.com',
     pros: [
       'Strong EU data centers',
       'Affordable entry plans',
@@ -131,7 +131,7 @@ export const palworldProviders: GameProvider[] = [
     ram: '4GB+',
     freeTrial: false,
     dataCenters: 'US, EU, Asia',
-    affiliateUrl: 'https://nodecraft.com?ref=YOUR_ID',
+    affiliateUrl: 'https://nodecraft.com',
     pros: [
       'Great mod support',
       'Easy game switching',
@@ -157,7 +157,7 @@ export const palworldProviders: GameProvider[] = [
     ram: '6GB+',
     freeTrial: false,
     dataCenters: 'US, EU',
-    affiliateUrl: 'https://empowerservers.com?ref=YOUR_ID',
+    affiliateUrl: 'https://empowerservers.com',
     pros: [
       'High memory configs',
       'Good customer support',
@@ -183,7 +183,7 @@ export const palworldProviders: GameProvider[] = [
     ram: '4GB+',
     freeTrial: false,
     dataCenters: 'US',
-    affiliateUrl: 'https://winternode.com?ref=YOUR_ID',
+    affiliateUrl: 'https://winternode.com',
     pros: [
       'Affordable US hosting',
       'Fast setup',
@@ -209,7 +209,7 @@ export const palworldProviders: GameProvider[] = [
     ram: '4GB+',
     freeTrial: false,
     dataCenters: 'US, EU',
-    affiliateUrl: 'https://mamboserver.com?ref=YOUR_ID',
+    affiliateUrl: 'https://mamboserver.com',
     pros: [
       'Helpful plan selector',
       'Transparent pricing',
