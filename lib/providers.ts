@@ -173,6 +173,58 @@ export const hostingProviders: Provider[] = [
     description:
       'Namecheap is best if you already own your domain and want cheap, reliable hosting with low renewal rates.',
   },
+  {
+    name: 'A2 Hosting',
+    slug: 'a2-hosting',
+    logo: '/images/a2-hosting.png',
+    monthlyPrice: 2.99,
+    freeEmailAccounts: 25,
+    storage: '100 GB SSD',
+    freeDomain: true,
+    websiteBuilder: 'WordPress + A2 SiteBuilder',
+    renewalPrice: 12.99,
+    supportChannels: '24/7 Phone + Chat + Tickets',
+    affiliateUrl: 'https://a2hosting.com?ref=YOUR_ID',
+    pros: [
+      'Anytime money-back guarantee',
+      'Free site migration',
+      'Phone support included',
+      'Good server speed for the price',
+    ],
+    cons: [
+      'Higher renewal pricing',
+      'Control panel can feel dated',
+    ],
+    score: 8.2,
+    description:
+      'A2 Hosting is a solid all-rounder with strong support options and a generous refund policy, good for small businesses wanting flexibility.',
+  },
+  {
+    name: 'GreenGeeks',
+    slug: 'greengeeks',
+    logo: '/images/greengeeks.png',
+    monthlyPrice: 2.95,
+    freeEmailAccounts: 50,
+    storage: 'Unlimited SSD',
+    freeDomain: true,
+    websiteBuilder: 'WordPress + GreenGeeks Site Builder',
+    renewalPrice: 11.95,
+    supportChannels: '24/7 Phone + Chat + Tickets',
+    affiliateUrl: 'https://greengeeks.com?ref=YOUR_ID',
+    pros: [
+      'Eco-friendly hosting (300% renewable energy match)',
+      'Unlimited storage on entry plan',
+      'Free nightly backups',
+      '50 free email accounts',
+    ],
+    cons: [
+      'Setup fee if you choose monthly billing',
+      'Renewal prices jump',
+    ],
+    score: 8.4,
+    description:
+      'GreenGeeks offers environmentally friendly hosting with unlimited storage and strong support, ideal for eco-conscious small businesses.',
+  },
 ];
 
 export const topPick = hostingProviders[0];

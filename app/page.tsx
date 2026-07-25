@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import CTAButton from '@/components/CTAButton';
+import AffiliateDisclaimer from '@/components/AffiliateDisclaimer';
 import { hostingProviders, topPick } from '@/lib/providers';
 
 export const metadata = {
@@ -13,13 +14,16 @@ export default function HomePage() {
     <div className="max-w-5xl mx-auto px-4 py-12">
       {/* Hero */}
       <section className="text-center mb-16">
+        <p className="text-blue-600 font-semibold mb-3">
+          Independent Hosting Comparisons for Small Businesses
+        </p>
         <h1 className="text-4xl md:text-5xl font-bold mb-5 leading-tight">
-          Find the Best Email &amp; Web Hosting for Your Small Business
+          Find the Best Email &amp; Web Hosting Bundle for Your Small Business
         </h1>
         <p className="text-lg text-gray-600 max-w-2xl mx-auto mb-8">
-          Stop overpaying for separate email and hosting services. We compare
-          all-in-one bundles side by side so you can pick the cheapest, most
-          reliable option.
+          We compare email + website hosting bundles side by side, so you can stop
+          overpaying for separate services and pick the plan that actually fits your
+          team.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <Link
@@ -115,6 +119,8 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      <AffiliateDisclaimer />
     </div>
   );
 }

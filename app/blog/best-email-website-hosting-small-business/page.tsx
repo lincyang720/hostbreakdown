@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import CTAButton from '@/components/CTAButton';
 import ComparisonTable from '@/components/ComparisonTable';
 import ReviewCard from '@/components/ReviewCard';
+import AffiliateDisclaimer from '@/components/AffiliateDisclaimer';
 import { hostingProviders, topPick } from '@/lib/providers';
 
 export const metadata: Metadata = {
@@ -54,11 +55,18 @@ export default function HostingBundlePage() {
         hosting and Google Workspace separately. Plus, you manage everything from one dashboard.
       </p>
 
+      <AffiliateDisclaimer />
+
       {/* Comparison Table */}
       <h2 className="text-2xl font-bold mt-10 mb-4">
         📊 All-in-One Email &amp; Web Hosting: Full Comparison
       </h2>
       <ComparisonTable />
+
+      <p className="text-sm text-gray-500 italic">
+        Prices shown are starting prices for the basic tier. Some links in this comparison are
+        affiliate links — we may earn a commission at no additional cost to you.
+      </p>
 
       {/* Reviews */}
       <h2 className="text-2xl font-bold mt-10 mb-4">Detailed Provider Reviews</h2>
@@ -157,6 +165,8 @@ export default function HostingBundlePage() {
           Compare all bundles →
         </CTAButton>
       </div>
+
+      <AffiliateDisclaimer />
 
       <p className="text-sm text-gray-400 mt-8">
         Last updated: July 25, 2026. Prices and features change frequently. We may earn a

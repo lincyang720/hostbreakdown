@@ -1,3 +1,5 @@
+import AffiliateDisclaimer from '@/components/AffiliateDisclaimer';
+
 export const metadata = {
   title: 'Contact Us',
   description: 'Contact HostBreakdown with questions, suggestions, or partnership inquiries.',
@@ -9,8 +11,8 @@ export default function ContactPage() {
       <h1 className="text-3xl font-bold mb-6">Contact Us</h1>
 
       <p className="mb-6">
-        Have a question about a hosting provider? Want to suggest a comparison?
-        Fill out the form below or email us directly.
+        Have a question about a hosting provider? Want to suggest a comparison? We read every
+        message and usually reply within 24-48 hours.
       </p>
 
       <div className="bg-gray-50 p-6 rounded-lg mb-8">
@@ -25,11 +27,19 @@ export default function ContactPage() {
         </p>
       </div>
 
-      <p className="text-sm text-gray-500">
-        We typically respond within 2 business days. For partnership or
-        affiliate inquiries, please include details about your company and the
-        proposed collaboration.
-      </p>
+      <div className="space-y-4 text-sm text-gray-600">
+        <p>
+          <strong>Partnership inquiries:</strong> If you represent a hosting provider and would
+          like us to review your service, please include your company name, target audience, and
+          any exclusive offers for our readers.
+        </p>
+        <p>
+          <strong>Corrections:</strong> Hosting prices and features change frequently. If you
+          spot outdated information, let us know and we will update the page.
+        </p>
+      </div>
+
+      <AffiliateDisclaimer />
     </div>
   );
 }
